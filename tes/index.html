@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>The Wedding - Powerful Invitation</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+  <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- OPENING -->
+<section class="opening" id="opening">
+
+  <div class="opening-content">
+    <p class="small-title">THE WEDDING OF</p>
+
+    <h1>ANDI <span>&</span> SITI</h1>
+
+    <p class="date">12 . 12 . 2027</p>
+
+    <div class="cover-photo">
+      <img src="assets/cover.jpg" alt="Wedding Cover">
+    </div>
+
+    <p class="guest">Kepada Yth.</p>
+    <h3 id="guestName">Tamu Undangan</h3>
+
+    <button class="gold-button" onclick="openInvitation()">
+      <i class="fa-solid fa-envelope-open"></i>
+      BUKA UNDANGAN
+    </button>
+  </div>
+
+</section>
+
+<!-- MAIN CONTENT -->
+<main id="mainContent">
+
+<!-- HERO -->
+<section class="hero section">
+
+  <p class="small-title">WE ARE GETTING MARRIED</p>
+
+  <h1>ANDI <span>&</span> SITI</h1>
+
+  <p class="subtitle">
+    Dengan penuh kebahagiaan kami mengundang
+    Anda untuk menjadi bagian dari hari istimewa kami.
+  </p>
+
+  <div class="hero-image">
+    <img src="assets/cover.jpg" alt="Pasangan">
+  </div>
+
+  <h2>12 DESEMBER 2027</h2>
+
+  <div id="countdown" class="countdown">
+    <div><strong id="days">00</strong><small>Hari</small></div>
+    <div><strong id="hours">00</strong><small>Jam</small></div>
+    <div><strong id="minutes">00</strong><small>Menit</small></div>
+    <div><strong id="seconds">00</strong><small>Detik</small></div>
+  </div>
+
+</section>
+
+<!-- COUPLE -->
+<section class="section couple">
+
+  <p class="small-title">THE BRIDE & GROOM</p>
+  <h2>Assalamu'alaikum</h2>
+
+  <p class="description">
+    Dengan memohon rahmat dan ridho Allah SWT,
+    kami bermaksud menyelenggarakan pernikahan putra-putri kami.
+  </p>
+
+  <div class="person">
+    <img src="assets/man.jpg" alt="Mempelai pria">
+    <h2>Andi Pratama</h2>
+    <p>Putra dari Bapak Ahmad & Ibu Siti</p>
+  </div>
+
+  <div class="ampersand">&</div>
+
+  <div class="person">
+    <img src="assets/women.jpg" alt="Mempelai wanita">
+    <h2>Siti Aisyah</h2>
+    <p>Putri dari Bapak Hasan & Ibu Aminah</p>
+  </div>
+
+</section>
+
+<!-- LOVE STORY -->
+<section class="section story">
+
+  <p class="small-title">OUR JOURNEY</p>
+  <h2>Love Story</h2>
+
+  <div class="story-item">
+    <span>2022</span>
+    <h3>First Meet</h3>
+    <p>Awal pertemuan yang menjadi cerita indah perjalanan kami.</p>
+  </div>
+
+  <div class="story-item">
+    <span>2024</span>
+    <h3>Relationship</h3>
+    <p>Memutuskan untuk saling mengenal dan melangkah bersama.</p>
+  </div>
+
+  <div class="story-item">
+    <span>2027</span>
+    <h3>Forever Together</h3>
+    <p>Hari ketika kami memutuskan untuk hidup bersama selamanya.</p>
+  </div>
+
+</section>
+
+<!-- EVENT -->
+<section class="section event">
+
+  <p class="small-title">SAVE THE DATE</p>
+  <h2>Wedding Event</h2>
+
+  <div class="event-card">
+    <i class="fa-solid fa-ring"></i>
+    <h3>Akad Nikah</h3>
+    <p>Minggu, 12 Desember 2027</p>
+    <p>08.00 WIB - Selesai</p>
+    <p>Gedung Serbaguna</p>
+  </div>
+
+  <div class="event-card">
+    <i class="fa-solid fa-champagne-glasses"></i>
+    <h3>Resepsi</h3>
+    <p>Minggu, 12 Desember 2027</p>
+    <p>11.00 WIB - 15.00 WIB</p>
+    <p>Gedung Serbaguna</p>
+  </div>
+
+  <a class="gold-button"
+     href="https://maps.google.com/?q=Jakarta"
+     target="_blank">
+    <i class="fa-solid fa-map-location-dot"></i>
+    BUKA GOOGLE MAPS
+  </a>
+
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery">
+
+  <p class="small-title">OUR MOMENTS</p>
+  <h2>Wedding Gallery</h2>
+
+  <div class="gallery-grid">
+    <img src="assets/gallery1.jpg" alt="Foto 1">
+    <img src="assets/gallery2.jpg" alt="Foto 2">
+    <img src="assets/gallery3.jpg " alt="Foto 3">
+  </div>
+
+</section>
+
+<!-- RSVP -->
+<section class="section rsvp">
+
+  <p class="small-title">RSVP</p>
+  <h2>Konfirmasi Kehadiran</h2>
+
+  <form id="rsvpForm">
+
+    <input type="text" id="name"
+      placeholder="Nama lengkap" required>
+
+    <select id="attendance" required>
+      <option value="">Konfirmasi kehadiran</option>
+      <option value="Hadir">Hadir</option>
+      <option value="Tidak Hadir">Tidak Hadir</option>
+    </select>
+
+    <input type="number" id="total"
+      placeholder="Jumlah tamu" min="1" max="10" value="1">
+
+    <textarea id="message"
+      placeholder="Tulis ucapan dan doa"></textarea>
+
+    <button type="submit" class="gold-button">
+      KIRIM KONFIRMASI
+    </button>
+
+  </form>
+
+</section>
+
+<!-- GIFT -->
+<section class="section gift">
+
+  <p class="small-title">WEDDING GIFT</p>
+  <h2>Hadiah Pernikahan</h2>
+
+  <p class="description">
+    Doa restu Anda merupakan hadiah terindah bagi kami.
+    Namun jika ingin memberikan tanda kasih, dapat melalui:
+  </p>
+
+  <div class="bank-card">
+    <h3>BANK BCA</h3>
+    <h2 id="rekening">1234567890</h2>
+    <p>ANDI PRATAMA</p>
+
+    <button onclick="copyRekening()" class="gold-button">
+      <i class="fa-regular fa-copy"></i>
+      SALIN REKENING
+    </button>
+  </div>
+
+</section>
+
+<!-- CLOSING -->
+<section class="section closing">
+
+  <h2>Thank You</h2>
+
+  <p>
+    Merupakan suatu kehormatan dan kebahagiaan
+    bagi kami apabila Anda berkenan hadir.
+  </p>
+
+  <h1>ANDI & SITI</h1>
+
+  <p>12 . 12 . 2027</p>
+
+</section>
+
+</main>
+
+<!-- BOTTOM NAVIGATION -->
+<nav class="bottom-nav">
+
+  <a href="#mainContent">
+    <i class="fa-solid fa-house"></i>
+    <small>Home</small>
+  </a>
+
+  <a href="#couple">
+    <i class="fa-solid fa-heart"></i>
+    <small>Couple</small>
+  </a>
+
+  <a href="#event">
+    <i class="fa-solid fa-calendar"></i>
+    <small>Event</small>
+  </a>
+
+  <a href="#gallery">
+    <i class="fa-solid fa-image"></i>
+    <small>Gallery</small>
+  </a>
+
+  <a href="#rsvp">
+    <i class="fa-solid fa-envelope"></i>
+    <small>RSVP</small>
+  </a>
+
+</nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>
